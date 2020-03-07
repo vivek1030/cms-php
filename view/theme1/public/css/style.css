@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css?family=Spartan&display=swap');
+body{
+    font-family: 'Spartan', sans-serif;
+}
+
+/* Hero section  */
+#herocorousel img{
+    max-height: 90vh;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+/* Navbar  */
+.nav-nc-bar button.navbar-toggler span {
+    display: block;
+    margin: 7px 0;
+    height: 2px;
+    background: white;
+}
+.nav-nc-bar .navbar-toggler:focus{
+    outline: unset;
+}
+.nav-nc-bar{
+    background-color: #191919;
+}
+
+.nav-nc-bar a.nav-link{
+    color: white;
+    font-size: 1.2rem;
+}
+.nav-nc-bar a.nav-link:hover{
+    color:red;
+}
+.nav-nc-bar li.nav-item {
+    padding: 6px 8px;
+}
+
+/* Footer  */
+footer.footer-nc {
+    background-color: #191919;
+    color:white;
+    padding: 4em 0;
+}
+footer.footer-nc p.footer-copyright {
+    margin-top: 4em;
+    text-align:center;
+}
+
+/* Section Wrapper  */
+.section-main-wrap {
+    padding: 3em 0;
+    color: white;
+    background-color: #191919;
+}
