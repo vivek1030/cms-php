@@ -129,7 +129,7 @@
                 header("Location: $x");
             }
             else{
-                echo "error";
+                echo "error upload";
             }
         } 
     }
