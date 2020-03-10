@@ -122,4 +122,14 @@
                 echo "failed";
             }
         } 
+         // Upload Image 
+         elseif($url == 'imgupload'){
+            if(add_image($_FILES['image'])){
+                $x = ROOT."/cms-admin/image";
+                header("Location: $x");
+            }
+            else{
+                echo "error";
+            }
+        } 
     }

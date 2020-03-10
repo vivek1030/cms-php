@@ -45,6 +45,12 @@
             </a>
           </li>
           <li class="nav-item">
+            <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/image">
+              <i class="mdi mdi-message-image menu-icon"></i>
+              <span class="menu-title">Image</span>
+            </a>
+          </li>
+          <li class="nav-item">
             <a class="nav-link" data-toggle="collapse" href="#ui-basic" aria-expanded="false" aria-controls="ui-basic">
               <i class="mdi mdi-circle-outline menu-icon"></i>
               <span class="menu-title">Page</span>
@@ -91,6 +97,9 @@
                    break;
                    case 'menu':
                     include "admin/inc/menu.php";
+                   break;
+                   case 'image':
+                    include "admin/inc/imageview.php";
                    break;
                    case 'footer':
                     include "admin/inc/footermenu.php";
