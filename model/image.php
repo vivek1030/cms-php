@@ -26,3 +26,32 @@
         
 
     }
+
+    // View All Image 
+    function all_image(){
+        $conn = get_connect();
+        $sql = "SELECT * FROM `image`";
+        $result = $conn->query($sql);
+        if ($result->num_rows > 0) {
+            return $row = $result->fetch_all(MYSQLI_ASSOC);
+        } else {
+            return false;
+        }
+    }
+    
+    // Delete image
+    function del_image($arr){
+        $id = $arr['id'];
+        $name = $arr['name'];
+        $conn = get_connect();
+        if(empty($id)){
+            return false;
+        }
+        $sql = "DELETE FROM `image` WHERE id=$id";
+        if ($conn->query($sql) === TRUE) {
+            unlink('./upload/'.$name);
+            return true;
+        } else {  
+            return false;
+        }
+    }

@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="<?php echo ROOT;?>/view/theme1/public/css/style.css">
 
     <title><?php echo $row['name'];?></title>
+    <style><?php $css = get_option('customcss'); echo $css['value'];?></style>
   </head>
   <body>
 

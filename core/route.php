@@ -132,4 +132,62 @@
                 echo "error upload";
             }
         } 
+        // Delete menu 
+        elseif($url == 'delimage'){
+            if(del_image($_POST)){
+                echo 'success';
+            }
+            else{
+                echo "failed";
+            }
+        } 
+        // Delete menu 
+        elseif($url == 'delfooter'){
+            if(del_footer($_POST['id'])){
+                echo 'success';
+            }
+            else{
+                echo "failed";
+            }
+        } 
+        // Set Homepage 
+        elseif($url == 'sethomepage'){
+            if(($_POST['id'])){
+                $x = set_option('sethomepage',$_POST['id']);
+                if($x)
+                echo 'success';
+                else
+                echo "failed";
+            }
+            else{
+                echo "failed";
+            }
+        } 
+        // Set Logo 
+        elseif($url == 'setlogo'){
+            if(($_POST['data'])){
+                $x = set_option('setlogo',$_POST['data']);
+                if($x)
+                echo 'success';
+                else
+                echo "failed";
+            }
+            else{
+                echo "failed";
+            }
+        } 
+        // Set Css 
+        elseif($url == 'customcss'){
+            if(($_POST['content'])){
+                $x = set_option('customcss',$_POST['content']);
+                if($x)
+                echo 'success';
+                else
+                echo "failed";
+            }
+            else{
+                echo "failed";
+            }
+        } 
+
     }

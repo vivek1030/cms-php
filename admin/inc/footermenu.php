@@ -27,7 +27,7 @@
                   <h4 class="card-title">Footer list</h4>
                  
                   <div class="table-responsive">
-                    <table class="table">
+                    <table class="table" data-url="<?php echo ROOT;?>">
                       <thead>
                         <tr>
                           <th>ID</th>
@@ -42,7 +42,8 @@
                                     <td><?php echo $x['id'];?></td>
                                     <td><?php echo $x['heading'];?></td>
                                     <td>
-                                        delete
+                                        <a href="#" class="del-footer mr-2" data-id="<?php echo $x['id'];?>">Delete</a>
+                                        <a href="#" class="edit-footer" data-id="<?php echo $x['id'];?>">Edit</a>
                                     </td>
                                 </tr>
                             <?php endforeach;?>

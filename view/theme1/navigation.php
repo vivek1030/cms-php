@@ -2,7 +2,8 @@
 <!-- Navigation bar  -->
  <nav class="navbar sticky-top navbar-expand-md nav-nc-bar">
       <div class="container">
-      <a class="navbar-brand" href="#"><img class="img-fluid" src="./public/img/logo2.png"></a>
+      <?php $logo = get_option('setlogo');?>
+      <a class="navbar-brand" href="<?php echo ROOT; ?>"><img class="img-fluid logo" src="<?php if($logo) echo $logo['value']; ?>"></a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar01" aria-controls="navbar01" aria-expanded="false" aria-label="Toggle navigation">
         <span style="width:35px;"></span>
         <span style="width:30px;margin-left:5px;"></span>
