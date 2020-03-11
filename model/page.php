@@ -166,3 +166,17 @@ function all_footer(){
         return false;
     }
 }
+
+// Delete footer 
+function del_footer($id){
+    $conn = get_connect();
+    if(empty($id)){
+        return false;
+    }
+    $sql = "DELETE FROM `footer` WHERE id=$id";
+    if ($conn->query($sql) === TRUE) {
+        return true;
+    } else {  
+        return false;
+    }
+}

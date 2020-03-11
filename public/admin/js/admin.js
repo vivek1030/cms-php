@@ -50,6 +50,29 @@ $(document).ready(function(){
         }
            
     })
+    // setHomepage page 
+    $('.sethomepage-admin-btn').on('click',function(){
+        let url = $(this).closest('.form-group').attr('data-url');
+        let val = $('.select-homepageinp').val();
+            $.ajax({
+                type: 'POST',
+                url: url+'/sethomepage',
+                data: {id:val},
+                beforeSend: function() {
+                
+                },
+                success: function(data) {
+                    
+                    if(data == 'success')
+                        window.location.reload();
+                    else
+                        alert('error server problem');   
+                },
+                complete: function() {
+                },
+            });
+           
+    })
     // edit page 
     $('.editpage-admin button').on('click',function(){
         let url = $('.editpage-admin').attr('action');
@@ -146,5 +169,106 @@ $(document).ready(function(){
         });
      
     });
+
+      // Delete Footer
+      $('.del-footer').on('click',function(){
+        
+        let id = $(this).attr('data-id');
+        let url = $(this).closest('table').attr('data-url');
+        ch = window.confirm('Are you sure ?');
+        if(ch){
+            $.ajax({
+                type: 'POST',
+                url: url+'/delfooter',
+                data: {id:id},
+                beforeSend: function() {
+                
+                },
+                success: function(data) {
+                    
+                    if(data == 'success')
+                        window.location.reload();
+                    else
+                        alert('error server problem');   
+                },
+                complete: function() {
+                },
+            });
+        }
+     
+    });
+      // Delete Image
+      $('.del-admin-img').on('click',function(){
+        
+        let id = $(this).attr('data-id');
+        let name = $(this).attr('data-name');
+        let url = $(this).closest('.row').attr('data-url');
+        ch = window.confirm('Are you sure ?');
+        if(ch){
+            $.ajax({
+                type: 'POST',
+                url: url+'/delimage',
+                data: {id:id,name:name},
+                beforeSend: function() {
+                
+                },
+                success: function(data) {
+                    
+                    if(data == 'success')
+                        window.location.reload();
+                    else
+                        alert('error server problem');   
+                },
+                complete: function() {
+                },
+            });
+        }
+     
+    });
+      // Set logo
+      $('.setlogo-admin-btn').on('click',function(){
+            let data = $('.inp-logo').val();
+            let url = $(this).closest('.form-group').attr('data-url');
+            $.ajax({
+                type: 'POST',
+                url: url+'/setlogo',
+                data: {data:data},
+                beforeSend: function() {
+                
+                },
+                success: function(data) {
+                    
+                    if(data == 'success')
+                        window.location.reload();
+                    else
+                        alert('error server problem');   
+                },
+                complete: function() {
+                },
+            });
+     
+        });
+
+      // Custom css
+    $('.customss-admin button').on('click',function(){
+        let url = $('.customss-admin').attr('action');
+        let data = $('.customss-admin').serialize();
+            $.ajax({
+                type: 'POST',
+                url: url,
+                data: data,
+                beforeSend: function() {
+                
+                },
+                success: function(data) {
+                    if(data == 'success')
+                        alert('Page update success');
+                     else
+                        alert('Error while update');   
+                },
+                complete: function() {
+                },
+            });
+    });   
 
 });

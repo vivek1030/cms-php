@@ -49,6 +49,13 @@ if (mysqli_query($conn, $sql)) {
 } else {
     echo "Error creating table: " . mysqli_error($conn);
 }
+$sql = "CREATE TABLE IF NOT EXISTS `option` ( `id` INT(20) NOT NULL AUTO_INCREMENT , `name` VARCHAR(255) NOT NULL , `value` TEXT NOT NULL , `meta` VARCHAR(255) NOT NULL , PRIMARY KEY (`id`))";
+
+if (mysqli_query($conn, $sql)) {
+    echo "Table MyGuests created successfully";
+} else {
+    echo "Error creating table: " . mysqli_error($conn);
+}
 
 
 mysqli_close($conn);

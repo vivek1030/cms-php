@@ -10,6 +10,7 @@
                     <input type="text" class="form-control form-control-sm mb-2 mr-3" autocomplete="off" name="name" placeholder="name">
                     <select name="slug" class="form-control form-control-sm mb-2 mr-3">
                         <option value="#" selected>none</option>
+                        <option value="/">/</option>
                         <?php 
                         $m = all_page();
                          foreach($m as $x){

@@ -72,8 +72,21 @@
             <div class="collapse" id="ui-apper">
               <ul class="nav flex-column sub-menu">
                 <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/menu">Menu</a></li>
-                <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/header">Header</a></li>
                 <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/footer">Footer</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-toggle="collapse" href="#ui-option" aria-expanded="false" aria-controls="ui-apper">
+              <i class="mdi mdi-settings menu-icon"></i>
+              <span class="menu-title">Setting</span>
+              <i class="menu-arrow"></i>
+            </a>
+            <div class="collapse" id="ui-option">
+              <ul class="nav flex-column sub-menu">
+                <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/sethome">Set Hompage</a></li>
+                <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/setlogo">Set Logo</a></li>
+                <li class="nav-item"> <a class="nav-link" href="<?php echo ROOT;?>/cms-admin/setcss">Custom Css</a></li>
               </ul>
             </div>
           </li>
@@ -103,6 +116,15 @@
                    break;
                    case 'footer':
                     include "admin/inc/footermenu.php";
+                   break;
+                   case 'sethome':
+                    include "admin/inc/sethome.php";
+                   break;
+                   case 'setlogo':
+                    include "admin/inc/setlogo.php";
+                   break;
+                   case 'setcss':
+                    include "admin/inc/setcss.php";
                    break;
                    default:
                     echo "no data found";

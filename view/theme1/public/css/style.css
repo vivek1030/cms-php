@@ -52,3 +52,8 @@ footer.footer-nc p.footer-copyright {
     color: white;
     background-color: #191919;
 }
+
+/* Logo Style  */
+.navbar-brand .logo{
+    max-height:50px;
+}
